@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     siteName: "Caldicana",
     images: [
       {
-        url: "/og.png",
+        url: "/og.jpg",
         width: 1200,
         height: 630,
         alt: "Caldicana — pastel de carne seca e caldo de cana",
